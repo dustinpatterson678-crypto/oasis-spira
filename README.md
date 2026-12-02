@@ -32,3 +32,9 @@ A fan project. **This repository holds no game files.** You need a disc image of
 ## Legal
 Final Fantasy X is the property of its owners; this project is not affiliated with them. It contains only original code
 (MIT, see oasis-ps2) and needs your own legally made copy of the game.
+
+## Note on painted (2D) scenes, for the Minecraft version
+Some places in Final Fantasy X are not 3D in the original game: they are pre-painted background pictures, with only the
+characters, effects and the walkable floor in 3D. When FFX is shown inside Minecraft (THE OASiS, still in development), these
+painted places appear as a **flat picture** until each one is rebuilt as a full 3D scene. That's expected, not a bug. Places
+that are 3D in the original game come through as real 3D.
