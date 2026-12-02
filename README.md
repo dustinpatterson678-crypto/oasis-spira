@@ -38,3 +38,6 @@ Some places in Final Fantasy X are not 3D in the original game: they are pre-pai
 characters, effects and the walkable floor in 3D. When FFX is shown inside Minecraft (THE OASiS, still in development), these
 painted places appear as a **flat picture** until each one is rebuilt as a full 3D scene. That's expected, not a bug. Places
 that are 3D in the original game come through as real 3D.
+
+## Report a bug
+Found something we missed? [Report it here](https://github.com/dustinpatterson678-crypto/oasis-spira/issues/new?template=bug_report.yml). Never attach game files or saves.
